@@ -1,0 +1,46 @@
+Tier 1: re-solve from scratch (30 problems, about 15 min each)
+
+These cover every pattern, and most of the rest are variations of them.
+
+Arrays/Strings: BestTimeBuySellStock, RotateArray, longestBalancedSubarray, longestPalindrome
+Binary search: FindFirstLastPosition, SearchInRotatedSortedArray, FindMinimumInRotatedSortedArray, KthMissingPositiveNumber
+HashMap: TwoSum, GroupWords, LongestConsecutiveSequence, majorityElement, SortAListBasedOnFrequency
+Sliding window: LongestSubstringWithoutRepeatingCharacters, MinimumSizeSubarraySum, PermutationinString, longestRepeatingCharacterReplacement, FruitIntoBaskets
+Stack: ValidParenthesesStack, DailyTemperatures, RemoveKDigits, EvaluateReversePolishNotation, AsteroidCollision
+Two pointers: sortColors, validPalindrome2, MergeSortedArray, numRescueBoats
+Linked list/Sorting: LinkedListCycle, MergeSortedLists
+Tier 2: read your own code and explain it in one line (about 5 min each)
+
+If you can't state the approach and complexity in one sentence, move that problem up to Tier 1.
+
+Sliding window variants: MaxConsecutiveOnes2 and 3, MaximizeConfusionExam, longestSubarrayOf1sAfterDeletingOne, maximumAverageSubarray, maximumSumOfDistinctSubarrays, MaximumNumberVowels, FindAllAnagramsString
+Binary search: BinarySearchCode, SearchInsertPosition, PeakIndexMountainArray, SmallestLetterGreaterThanTarget
+HashMap/HashSet: Anagram, FindAllTheAnagramsInAList, ContainsDuplicateII, Isomorphic, WordPattern, firstUniqChar, RansomNote, isHappy
+Stack: OnlineStockSpan, SimplifyPath, Removing_Stars, RemoveAllAdjacentDuplicates, and the three parentheses-minimum problems
+Others: BestTimeBuySellStock2, MaxNumberKSumPairs, TwoSum2, removeDuplicates, sortedSquares, findKthLargest, MiddleLinkedList
+Tier 3: skip
+
+These are too easy to need revision: SecondLargest, SecondSmallest, flattenList, ReverseArray, ReverseString, LengthLastWord, IsUgly, plusOne, CreateLinkedList, Duplicate, EachElementFrequency, Swiss, and similar ones.
+
+How to practice quickly
+Set a 15-minute timer per Tier 1 problem. Explain your approach out loud first, then code it.
+If you're stuck, open your own old solution, not a new one. Read it for 1 minute, close it, and rewrite it from scratch.
+Log every mistake in the notes table, not just the failures. A wrong loop bound counts.
+Do 6 to 8 Tier 1 problems a day. That finishes Tier 1 in about 4 days. Spend day 5 on Tier 2 and a timed mock.
+Before the interview, retype the cheat sheet templates for sliding window, binary search and monotonic stack from memory.
+
+
+# Coding Interview checklist to approach a problem in an interview.
+--> Don't panic or rush to write the code. <--
+ 1. Read the problem carefully.(note down points what you understood from the question)
+ 2. Understand the requirements.
+     * What are the inputs and outputs?
+     * What are the constraints (time, space, and input size)?
+ 3. Do a dry run with an example (preferably on paper first).
+ 4. Think of the brute-force solution.
+ 5. Identify the underlying pattern or algorithm.
+ 6. Consider whether the solution can be optimized.
+ 7. Think about the edge cases.
+ 8. Explain your approach before you start coding.
+ 9. Write clean, readable code using meaningful variable and method names.
+10. Test your solution with sample inputs, edge cases, and boundary cases.
