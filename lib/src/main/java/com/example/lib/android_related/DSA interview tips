@@ -2,12 +2,12 @@ Tier 1: re-solve from scratch (30 problems, about 15 min each)
 
 These cover every pattern, and most of the rest are variations of them.
 
-Arrays/Strings: BestTimeBuySellStock, RotateArray, longestBalancedSubarray, longestPalindrome
-Binary search: FindFirstLastPosition, SearchInRotatedSortedArray, FindMinimumInRotatedSortedArray, KthMissingPositiveNumber
+Arrays/Strings: BestTimeBuySellStock, RotateArray
 HashMap: TwoSum, GroupWords, LongestConsecutiveSequence, majorityElement, SortAListBasedOnFrequency
-Sliding window: LongestSubstringWithoutRepeatingCharacters, MinimumSizeSubarraySum, PermutationinString, longestRepeatingCharacterReplacement, FruitIntoBaskets
-Stack: ValidParenthesesStack, DailyTemperatures, RemoveKDigits, EvaluateReversePolishNotation, AsteroidCollision
 Two pointers: sortColors, validPalindrome2, MergeSortedArray, numRescueBoats
+Sliding window: LongestSubstringWithoutRepeatingCharacters, MinimumSizeSubarraySum, PermutationinString, longestRepeatingCharacterReplacement, FruitIntoBaskets
+Binary search: FindFirstLastPosition, SearchInRotatedSortedArray, FindMinimumInRotatedSortedArray, KthMissingPositiveNumber
+Stack: ValidParenthesesStack, DailyTemperatures, RemoveKDigits, EvaluateReversePolishNotation, AsteroidCollision
 Linked list/Sorting: LinkedListCycle, MergeSortedLists
 Tier 2: read your own code and explain it in one line (about 5 min each)
 
@@ -44,3 +44,6 @@ Before the interview, retype the cheat sheet templates for sliding window, binar
  8. Explain your approach before you start coding.
  9. Write clean, readable code using meaningful variable and method names.
 10. Test your solution with sample inputs, edge cases, and boundary cases.
+
+longestBalancedSubarray
+longestPalindrome
