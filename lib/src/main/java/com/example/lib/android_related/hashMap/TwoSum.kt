@@ -7,11 +7,11 @@ fun main() {
     println(result.toList())
 }
 
-fun twoSum(arr: IntArray, target: Int): IntArray{
+fun twoSum(arr: IntArray, target: Int): IntArray {
     val map = mutableMapOf<Int, Int>()
-    for(i in arr.indices){
+    for (i in arr.indices) {
         val current = target - arr[i]
-        if(map.containsKey(current)){
+        if (map.containsKey(current)) {
             return intArrayOf(map[current]!!, i)
         }
         map[arr[i]] = i
